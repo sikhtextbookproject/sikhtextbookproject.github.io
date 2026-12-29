@@ -21,7 +21,7 @@ document.querySelectorAll("[data-email]").forEach(a => {
   a.href = `mailto:${EMAIL}?subject=${encodeURIComponent(a.dataset.email)}`;
   if ("show" in a.dataset) a.textContent = EMAIL;
 });
-if (!EMAIL && !BOOKING) document.querySelectorAll(".booking p").forEach(p => p.textContent = "Booking opens soon.");
+if (!EMAIL && !BOOKING) document.querySelectorAll(".booking p").forEach(p => p.textContent = "Coming soon!");
 if (EMAIL) document.querySelectorAll("[data-cc]").forEach(a => a.href += `?cc=${EMAIL}`);
 
 if (BOOKING) document.querySelectorAll(".booking").forEach(box => {
